@@ -26,12 +26,12 @@ A부터 Z까지, 한국 생활에 필요한 정보와 커뮤니티를 한 곳에
 
 ## 🛠️ 개발팀 인원
 
-- Client: 이지원 / (전) 차승우 최준우
+- Client: (전) [이지원](https://github.com/4ch1o3) 차승우 최준우
 - Backend: 김지민 황성욱 / (전) 이예빈
 - Database: (전) 김민구
 - AI: 김지윤
 - PM: 양성혁
-- Lead Developer: 이지원
+- Lead Developer: (전) [이지원](https://github.com/4ch1o3)
 
 ---
 
@@ -43,7 +43,7 @@ A부터 Z까지, 한국 생활에 필요한 정보와 커뮤니티를 한 곳에
 - 2026.4.1: Google Play Store 정식 출시 (v1.1.1)
 - 2026.4.23: App Store 정식 출시 (v2.0.0)
 
-- 2026.11.9: **v3.5.3 (Latest)**
+- 2026.11.30: **v3.6.0 (Latest)**
 
   > See all update history in [CHANGELOG.md](../CHANGELOG.md)
 
